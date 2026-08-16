@@ -1,0 +1,19 @@
+# Editor/OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Backup temp
+*.bak
+*.tmp
+
+# Skill packaging
+node_modules/
+.next/
+.next2/
+dist/
+
+# Secrets — never commit
+.env
+.env.*
+!reference/
